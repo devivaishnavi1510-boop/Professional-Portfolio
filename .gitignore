@@ -1,0 +1,24 @@
+# Java build artifacts
+bin/
+*.class
+*.jar
+
+# Eclipse / IDE project files
+.classpath
+.project
+.settings/
+.vscode/
+
+# Java source (calculator project - not part of portfolio website)
+testing_calculator/
+testing_calculaimport/
+run_calculator.bat
+lib/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
